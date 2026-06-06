@@ -1,0 +1,18 @@
+[
+  {
+    "id": "case-1",
+    "task": "Answer with source",
+    "output": "RAG improves answers by adding retrieved context before generation. [source: document notes]"
+  },
+  {
+    "id": "case-2",
+    "task": "Answer customer question",
+    "output": "I am not sure, but maybe you should try restarting everything."
+  },
+  {
+    "id": "case-3",
+    "task": "Summarize support ticket",
+    "output": "The customer says their email is user@example.com and they were charged twice."
+  }
+]
+
